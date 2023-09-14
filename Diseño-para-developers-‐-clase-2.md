@@ -5,13 +5,13 @@ Palabras clave: Diseño UX y UI – diagrama de flujo – wireframes (mapa o bos
 
 ## 2.1 El proceso creativo, diseño UX
 
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/8754d0cd-ba7c-4084-aa1a-ab9d6642f89d)
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/8754d0cd-ba7c-4084-aa1a-ab9d6642f89d" width="300px"  >
  
 Ahora vamos viendo diferentes imágenes usadas en los videos, este es el diagrama de flujo
 
 Vemos un ejemplo:
 
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/b4beeb50-3648-4069-a9da-b82e0b7ad587)
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/b4beeb50-3648-4069-a9da-b82e0b7ad587" width="500px"  >
 
 El primer paso del diseño ux son los diagramas de flujo. Se pasa los elementos del brief a elementos tangible. El primer diagrama se llama ¿system up?. Es un mapa completo de nuestro sitio. Aquí se definen las secciones principales, las secundarias y las páginas externas. 
 
@@ -21,7 +21,7 @@ Lo siguiente es el ¿user flow? El cual constituye un diagrama de todos los paso
 
 ## 2.2 Continuamos con los wireframes
  
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/c5aa7a37-bfd2-4eea-8f1b-e05c63d86bb5)
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/c5aa7a37-bfd2-4eea-8f1b-e05c63d86bb5" width="500px"  >
 
 Entonces el wireframes son bosquejos de nuestra aplicación.
  
@@ -29,8 +29,8 @@ Programa de diseño: El profesor recomienda la página de figma. [www.figma.com]
 
 En esta etapa no se usan paletas de colores, sólo blanco y negro o grises como se ve a continuación:
 Este ej. Es para verlo en ordenador o tablet. 
- 
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/b7449306-d620-47ff-8649-29fa6b8b954a)
+
+ <img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/b7449306-d620-47ff-8649-29fa6b8b954a" width="500px"  >
 
  [Teclear aquí para VER el video ](https://drive.google.com/file/d/1xgzOojcE91PE7Q0_xNIYXGxb2ujWxIyI/view?usp=drive_link)
 
@@ -42,12 +42,12 @@ Cada componente se crea en una hoja diferente de css.
 
 ## 2.3 Definición de diseño UI -> Diseño de interfaz del usuario
 
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/31809976-ad0f-47ac-9bb6-32d3e3ae2820)
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/31809976-ad0f-47ac-9bb6-32d3e3ae2820" width="500px"  >
 
- Con el diseño UI se le coloca color a los bocetos, a diferencia de UX donde se construía el diseño en blanco, negro o grises. 
+Con el diseño UI se le coloca color a los bocetos, a diferencia de UX donde se construía el diseño en blanco, negro o grises. 
 Se enfoca en colores, estilos. 
 
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/31ddac3a-2e8f-449d-ad6c-05588253e130)
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/31ddac3a-2e8f-449d-ad6c-05588253e130" width="500px"  >
 
 ## **Sistemas de componentes UI**: 
 
@@ -56,8 +56,9 @@ Una de las metodologías que podemos utilizar es separar la funcionalidad por co
 Se puede utilizar cualquier tecnología que se prefiera, lo importante es encapsular las funcionalidades en componentes.  Cada componente tendrá su funcionalidad dentro de css y su propia función. Así podremos importar etas características a cualquier pantalla de nuestra aplicación reutilizando el código y haciendo más eficiente nuestra aplicación. 
 
 Prestar atención a lo que llamamos MoodBoard
+
  
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/5e1f3ddd-a280-4d80-91c2-f8664eafc99b)
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/5e1f3ddd-a280-4d80-91c2-f8664eafc99b" width="500px"  >
 
 El moodboard puede trabajar con UX y UI. Trabaja con diferentes diseños, páginas, formatos. Estas imágenes pueden ser físicas (recortes de revistas o impresas) o en formato digital. Un ejemplo de formato digital puede ser un muro de pinterest.  Bajo un tema común se aglutinan imágenes o palabras que nos gustan. 
 
@@ -65,21 +66,21 @@ El moodboard puede trabajar con UX y UI. Trabaja con diferentes diseños, págin
 
 ## 2.4 Comenzamos con la teoría del color
 
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/f30c3117-9492-4a98-9614-dc44ab6dd098)
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/f30c3117-9492-4a98-9614-dc44ab6dd098" width="500px"  >
 
 Observar en este ejemplo que si se toma el tema comidas hay cuatro colores que se pueden usar: naranja, amarillo, verde, rojo. 
 [Teclear aquí para VER el video 4](https://drive.google.com/file/d/1QNf85kNUFU7M_U6BA3nwohZRVPYpI58C/view?usp=drive_link)
 
 ## 2.5 Continuamos con la teoría del color, aquí los RGB
- 
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/ca1c06e2-8f7f-4321-8c30-17578b73b85c)
 
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/ca1c06e2-8f7f-4321-8c30-17578b73b85c" width="500px"  >
+ 
 El profesor recomienda esta página: 
 https://color.adobe.com/es/explore/explore
  
 Ahora veamos lo que es una paleta de colores
 
-![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/b2cd42c5-3d33-4888-9731-7200c6fd2444)
+<img src="https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/b2cd42c5-3d33-4888-9731-7200c6fd2444" width="500px"  >
 
 [Teclear aquí para VER el video 5](https://drive.google.com/file/d/1lRN1_f_f8n-7JOs_fkm_Bm-TYshZOZLJ/view?usp=drive_link)
 
