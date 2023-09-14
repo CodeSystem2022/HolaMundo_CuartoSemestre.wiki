@@ -49,7 +49,7 @@ Se enfoca en colores, estilos.
 
 ![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/31ddac3a-2e8f-449d-ad6c-05588253e130)
 
-Sistemas de componentes UI: 
+## **Sistemas de componentes UI**: 
 
 Una de las metodologías que podemos utilizar es separar la funcionalidad por componentes. Es decir, es un conjunto de componentes que vamos a utilizar para crear nuestra aplicación. Esos componentes funcionan como una librería. 
 
@@ -62,6 +62,7 @@ Prestar atención a lo que llamamos MoodBoard
 El moodboard puede trabajar con UX y UI. Trabaja con diferentes diseños, páginas, formatos. Estas imágenes pueden ser físicas (recortes de revistas o impresas) o en formato digital. Un ejemplo de formato digital puede ser un muro de pinterest.  Bajo un tema común se aglutinan imágenes o palabras que nos gustan. 
 
 [Teclear aquí para VER el video 3](https://drive.google.com/file/d/1XbUszg-XMkkjKAhx5yOcmWFe6aVRM4n7/view?usp=drive_link)
+
 ## 2.4 Comenzamos con la teoría del color
 
 ![image](https://github.com/CodeSystem2022/HolaMundo_CuartoSemestre/assets/92409193/f30c3117-9492-4a98-9614-dc44ab6dd098)
@@ -75,9 +76,6 @@ Observar en este ejemplo que si se toma el tema comidas hay cuatro colores que s
 
 El profesor recomienda esta página: 
 https://color.adobe.com/es/explore/explore
- 
-El de arriba es un ejemplo de comidas, como se utilizan determinados colores en una página asociados a alguna función. 
-A continuación, un ejemplo del uso de colores para distintos botones a utilizar como alertas de errores, alertas, animaciones, alertas de lectura etc. 
  
 Ahora veamos lo que es una paleta de colores
 
